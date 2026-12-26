@@ -1,0 +1,13 @@
+bin/
+obj/
+artifacts/
+*.user
+*.es3*
+*.dll
+*.pdb
+*.log
+*.zip
+!/PowerOfMusic-*.zip
+.env*
+.vs/
+.worktrees/

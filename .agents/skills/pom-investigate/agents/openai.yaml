@@ -1,0 +1,4 @@
+interface:
+  display_name: "磁带复兴 · 原版调用链调查"
+  short_description: "核验深空当铺游戏版本、播放器生命周期、接口和原版副作用"
+  default_prompt: "使用 $pom-investigate 完成原版调用链调查，列出验证结果与未验证项。"

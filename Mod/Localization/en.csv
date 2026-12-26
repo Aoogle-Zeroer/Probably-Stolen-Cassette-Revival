@@ -1,0 +1,64 @@
+power_of_music_title,Cassette Revival
+power_of_music_tape,Business tape
+power_of_music_cell,Battery
+power_of_music_preview,Workshop effect
+power_of_music_cost_3,Uses 3 charge on successful activation at shop opening, once per day.
+power_of_music_cost_6,Uses 6 charge on successful activation at shop opening, once per day.
+power_of_music_cost_10,Uses 10 charge on successful activation at shop opening, once per day.
+power_of_music_cassette1d,The first failed regular haggle won't drive the customer away.
+power_of_music_cassette1l,Customers stay after the first two failed regular haggles.
+power_of_music_cassette1,Customers stay after failed regular haggles all day.
+power_of_music_cassette2d,Save 25% on your first purchase today.
+power_of_music_cassette2l,Save 20% on your first purchase and 15% on the second.
+power_of_music_cassette2,Save 15% on each of your first three purchases.
+power_of_music_cassette3d,Pay 20% less but earn 15% less on sales all day.
+power_of_music_cassette3l,Pay 15% less but earn 5% less on sales all day.
+power_of_music_cassette3,Pay 12% less but earn 1% less on sales all day.
+power_of_music_cassette4d,Earn 25% more on junk and 10% more on other basic materials.
+power_of_music_cassette4l,Earn 35% more on junk all day.
+power_of_music_cassette4,Earn 45% more on your first junk sale and 25% more thereafter.
+power_of_music_cassette5d,Earn 24% more from today's second buyer.\nOnly paying buyers count, once per visit.
+power_of_music_cassette5l,Earn 18% more from today's second and third buyers.\nOnly paying buyers count, once per visit.
+power_of_music_cassette5,Earn 12% more from the second buyer onward.\nOnly paying buyers count, once per visit.
+power_of_music_cassette6d,Search twice more on tonight's first junkyard visit.
+power_of_music_cassette6l,Search 3 more times on tonight's first junkyard visit.
+power_of_music_cassette6,Search 4 more times on tonight's first junkyard visit.
+power_of_music_cassette7d,Your first wrong accusation costs no reputation.\nEach correct one adds 10 percentage points to that item's purchase discount.
+power_of_music_cassette7l,Each correct accusation adds 15 percentage points\nto that item's purchase discount.
+power_of_music_cassette7,Your first correct accusation adds 25 percentage points\nto that item's purchase discount. Later successes add 10 points each.
+power_of_music_cassette8d,Buy 3 different goods together outside wholesale to save 12%.
+power_of_music_cassette8l,Save another 20% off wholesale prices.
+power_of_music_cassette8,Save an extra 25% on the first wholesale order and 15% thereafter.
+power_of_music_cassette9d,Pay 6% less and earn 4% more on sales all day.
+power_of_music_cassette9l,Pay 9% less on purchases all day.
+power_of_music_cassette9,Pay 10% less on purchases all day.
+power_of_music_cassette10d,Replaces one corrupted tape slot.\nRestocks favor a corrupted tape of a track you don't own.
+power_of_music_cassette10l,Replaces one corrupted tape slot.\nRestocks offer a damaged tape missing from your collection.
+power_of_music_cassette10,Replaces one corrupted tape slot.\nRestocks offer a pristine tape missing from your collection.
+power_of_music_cassette11d,Each eligible machine makes 1.5x progress the first time it runs tonight.
+power_of_music_cassette11l,Each eligible machine makes 1.75x progress the first time it runs tonight.
+power_of_music_cassette11,Each eligible machine makes double progress the first time it runs tonight.
+power_of_music_cassette12d,The first eligible supply sign has a 100% trigger chance.
+power_of_music_cassette12l,With 100+ appeal, the showcase can attract buyers for up to 1 additional category.
+power_of_music_cassette12,With 100+ appeal, the showcase can attract buyers for up to 2 additional categories.
+power_of_music_cassette13d,Earn 30% more selling music tapes in any condition.
+power_of_music_cassette13l,Earn 20% more on luxury goods all day.
+power_of_music_cassette13,Earn 30% more on the first luxury sale and 10% more thereafter.
+power_of_music_cassette14d,Each recycler can process up to 2 more units of scrap tonight.
+power_of_music_cassette14l,Each recycler can process up to 3 more units of scrap tonight.
+power_of_music_cassette14,Each recycler can process up to 4 more units of scrap tonight.
+power_of_music_cooldown_0,No cooldown. Play again next business day.
+power_of_music_cooldown_1,Skip 1 business day. Shared across all versions of this track.
+power_of_music_cooldown_2,Skip 2 business days. Shared across all versions of this track.
+power_of_music_ready,This track is available again on day {0}.
+power_of_music_active,Charge paid. Tape locked until closing.
+power_of_music_night,Tonight stays reserved even if the tape is removed.
+power_of_music_reserved,Reserved for day {0}. Expected charge {1} → {2}.
+power_of_music_cooling,Leave in the slot to resume after cooldown.
+power_of_music_low,Low charge. Replace the battery before opening.
+power_of_music_missing,Insert a battery in the workshop slot.
+power_of_music_supply,Waiting for restock day. No charge used.
+power_of_music_complete,Collection complete for this condition. No charge used.
+power_of_music_pending,Charge and cooldown apply only if a matching customer joins the opening queue.
+power_of_music_joined,Matching customers queued today: {0}.
+power_of_music_no_customer,No eligible customer joined today. No charge or cooldown.

@@ -1,0 +1,4 @@
+interface:
+  display_name: "磁带复兴 · 构建与包检查"
+  short_description: "编译磁带复兴独立工程、回归测试、扫描权限并核验测试包内容"
+  default_prompt: "使用 $pom-build-verify 完成构建与包检查，列出验证结果与未验证项。"

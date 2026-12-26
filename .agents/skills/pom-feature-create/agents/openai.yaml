@@ -1,0 +1,4 @@
+interface:
+  display_name: "磁带复兴 · 播放器功能开发"
+  short_description: "实现磁带复兴播放器交互、物品资格、存档和经营功能并补充回归"
+  default_prompt: "使用 $pom-feature-create 完成播放器功能开发，列出验证结果与未验证项。"

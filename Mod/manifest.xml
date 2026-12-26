@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Manifest>
+  <ID>power_of_music</ID>
+  <Name>磁带复兴</Name>
+  <Author>Unknown</Author>
+  <ModVersion>0.3.3</ModVersion>
+  <Description>POC-04 经营磁带已生效，开店扣电并锁带。停用或降级前请先取出两槽物品并保存。</Description>
+  <GameVersions><Version>1.0.2</Version></GameVersions>
+  <Prerequisites />
+  <Assemblies><Assembly>PowerOfMusic.dll</Assembly></Assemblies>
+  <Capabilities />
+</Manifest>

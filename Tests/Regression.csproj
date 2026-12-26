@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RestoreSources>$(MSBuildProjectDirectory)</RestoreSources>
+    <NuGetAudit>false</NuGetAudit>
+  </PropertyGroup>
+  <ItemGroup><Compile Include="../Mod/*.cs" /></ItemGroup>
+  <PropertyGroup><GameDir Condition="'$(GameDir)' == ''">$(PROBABLY_STOLEN_DIR)</GameDir></PropertyGroup>
+  <ItemGroup><Reference Include="0Harmony"><HintPath>$(GameDir)\Probably Stolen_Data\Managed\0Harmony.dll</HintPath></Reference></ItemGroup>
+</Project>

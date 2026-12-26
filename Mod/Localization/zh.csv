@@ -1,0 +1,64 @@
+power_of_music_title,磁带复兴
+power_of_music_tape,经营磁带
+power_of_music_cell,经营电池
+power_of_music_preview,工作间效果
+power_of_music_cost_3,开店时成功启用才消耗 3 点电量，每天只扣一次。
+power_of_music_cost_6,开店时成功启用才消耗 6 点电量，每天只扣一次。
+power_of_music_cost_10,开店时成功启用才消耗 10 点电量，每天只扣一次。
+power_of_music_cassette1d,当天第一次普通议价失败，顾客仍会留下。
+power_of_music_cassette1l,当天前两次普通议价失败，顾客仍会留下。
+power_of_music_cassette1,当天顾客不会因普通议价失败而离开。
+power_of_music_cassette2d,当天第一笔进货省 25%。
+power_of_music_cassette2l,当天第一笔进货省 20%，第二笔省 15%。
+power_of_music_cassette2,当天前三笔进货各省 15%。
+power_of_music_cassette3d,全天进货省 20%，但卖货也会少收 15%。
+power_of_music_cassette3l,全天进货省 15%，但卖货也会少收 5%。
+power_of_music_cassette3,全天进货省 12%，但卖货也会少收 1%。
+power_of_music_cassette4d,卖废品多收 25%，卖其他基础材料多收 10%。
+power_of_music_cassette4l,全天卖废品多收 35%。
+power_of_music_cassette4,当天第一单废品多卖 45%，之后多卖 25%。
+power_of_music_cassette5d,卖给当天第 2 位买家的货，多收 24%。\n只算实际买过货的顾客，同一趟买多次只算一位。
+power_of_music_cassette5l,卖给当天第 2、3 位买家的货，多收 18%。\n只算实际买过货的顾客，同一趟买多次只算一位。
+power_of_music_cassette5,从当天第 2 位买家开始，卖货多收 12%。\n只算实际买过货的顾客，同一趟买多次只算一位。
+power_of_music_cassette6d,当晚第一次去垃圾场，可以多搜 2 次。
+power_of_music_cassette6l,当晚第一次去垃圾场，可以多搜 3 次。
+power_of_music_cassette6,当晚第一次去垃圾场，可以多搜 4 次。
+power_of_music_cassette7d,当天首次指认失败不扣声望。\n每次指认成功，该商品的收购折扣增加 10 个百分点。
+power_of_music_cassette7l,每次指认成功，该商品的收购折扣增加 15 个百分点。
+power_of_music_cassette7,指认成功时，该商品的收购折扣会提高。\n当天首次提高 25 个百分点，之后每次提高 10 个百分点。
+power_of_music_cassette8d,普通进货时，一单买满 3 种不同的货，整单省 12%。
+power_of_music_cassette8l,每笔批发都能在批发价上再省 20%。
+power_of_music_cassette8,当天第一笔批发再省 25%，之后每笔再省 15%。
+power_of_music_cassette9d,全天进货省 6%，卖货多收 4%。
+power_of_music_cassette9l,全天进货省 9%。
+power_of_music_cassette9,全天进货省 10%。
+power_of_music_cassette10d,替换一个损坏磁带货位。\n补给日（每 7 天一次），供货商优先出售\n你尚未拥有的曲目，品相为损坏。
+power_of_music_cassette10l,替换一个损坏磁带货位。\n补给日（每 7 天一次），供货商会卖一盘你缺少的受损磁带。
+power_of_music_cassette10,替换一个损坏磁带货位。\n补给日（每 7 天一次），供货商会卖一盘你缺少的完好磁带。
+power_of_music_cassette11d,当晚每台适用机器首次加工，\n获得的进度为平时的 1.5 倍。
+power_of_music_cassette11l,当晚每台适用机器首次加工，\n获得的进度为平时的 1.75 倍。
+power_of_music_cassette11,当晚每台适用机器第一次加工时，进度增加量翻倍。
+power_of_music_cassette12d,当天第一个符合条件的补给招牌，\n招来卖家的几率从 75% 提高到 100%。
+power_of_music_cassette12l,吸引力达到 100 后，展示柜最多可多为 1 类商品招来买家。
+power_of_music_cassette12,吸引力达到 100 后，展示柜最多可多为 2 类商品招来买家。
+power_of_music_cassette13d,卖音乐磁带多收 30%，任何品相都算。
+power_of_music_cassette13l,全天卖奢侈品多收 20%。
+power_of_music_cassette13,当天第一单奢侈品多卖 30%，之后多卖 10%。
+power_of_music_cassette14d,当晚每台回收机最多能多处理 2 单位废料。
+power_of_music_cassette14l,当晚每台回收机最多能多处理 3 单位废料。
+power_of_music_cassette14,当晚每台回收机最多能多处理 4 单位废料。
+power_of_music_cooldown_0,同曲无冷却，次日可再用。
+power_of_music_cooldown_1,同曲冷却 1 个营业日，所有品相共享。
+power_of_music_cooldown_2,同曲冷却 2 个营业日，所有品相共享。
+power_of_music_ready,同曲最早可用日为第 {0} 天。
+power_of_music_active,已扣电 · 生效中，关店后可取出磁带。
+power_of_music_night,已保留今晚资格，取出磁带不影响今晚。
+power_of_music_reserved,已预约第 {0} 天 · 预计电量 {1} → {2}
+power_of_music_cooling,等待同曲冷却，留在槽内会自动续约。
+power_of_music_low,电量不足，开店前请换电池。
+power_of_music_missing,请在经营电池槽放入电池。
+power_of_music_supply,等待补给日，暂不扣电。
+power_of_music_complete,该品相已集齐，暂不扣电。
+power_of_music_pending,开店时目标顾客成功入队才扣电并进入冷却。
+power_of_music_joined,今天已有 {0} 位目标顾客入队。
+power_of_music_no_customer,今天没有符合条件的顾客入队，未扣电、无冷却。
