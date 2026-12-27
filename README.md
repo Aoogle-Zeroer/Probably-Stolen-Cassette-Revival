@@ -2,11 +2,15 @@
 
 《深空当铺》（Probably Stolen）的独立 Mod。将 14 首原版磁带的 42 种品相变成经营选择。损坏磁带也有独特用途，例如损坏的《暗物质》能抵消当天首次指认失败的声望损失。
 
-**[下载 v0.3.3 安装包](https://github.com/Aoogle-Zeroer/Probably-Stolen-Cassette-Revival/raw/refs/heads/main/PowerOfMusic-0.3.3.zip)** · [SHA-256 校验值](SHA256SUMS.txt) · [各曲效果与测试记录](Tasks/POC-04.md)
+**[Steam 创意工坊订阅](https://steamcommunity.com/sharedfiles/filedetails/?id=3863627731)** · **[下载 v0.3.3 安装包](https://github.com/Aoogle-Zeroer/Probably-Stolen-Cassette-Revival/raw/refs/heads/main/PowerOfMusic-0.3.3.zip)** · [SHA-256 校验值](SHA256SUMS.txt) · [各曲效果与测试记录](Tasks/POC-04.md)
 
 游戏内名称为「磁带复兴」。适用游戏版本 1.0.2 系列，验证基线为 1.0.2.2。可独立使用，不需要米塔合集。仓库不提供原版音乐或游戏文件。
 
 ## 安装与升级
+
+工坊版和本地版任选一种，避免同一模组加载两份。使用工坊版时，先备份存档，在上方页面订阅，下载完成后进入模组管理启用「磁带复兴」。
+
+手动安装或更新本地版按以下步骤操作。
 
 1. 保存并退出游戏，备份存档。下载上方安装包。
 2. 解压到游戏的 Mods 目录，确认文件位置为 `Mods/power_of_music/manifest.xml`。升级时把旧目录移到 Mods 以外，避免重复加载。

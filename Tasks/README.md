@@ -10,4 +10,4 @@
 |42 种经营效果和交易修正|[POC-04](POC-04.md)|
 |公开维护|[构建和发布](../docs/DEVELOPMENT.md)|
 
-新任务从 [任务模板](../Templates/Change.md) 开始。回归示例见 Tests/Program.cs 中的 hat price row、same buyer 和 no Mita breakdown。米塔专属交易保持隔离，原版食物收购允许叠加。前者和后者必须同时验证。
+新任务从 [任务模板](../Templates/Change.md) 开始。回归示例见 Tests/Program.cs 中的 hat price row、same buyer 和 no Mita breakdown。米塔专属交易保持隔离，帽子米塔购买原版食物允许叠加。前者和后者必须同时验证。
